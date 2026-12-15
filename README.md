@@ -1,6 +1,9 @@
 # TaskFlow
 
+![CI](https://github.com/Bekim98/taskflow/actions/workflows/ci.yml/badge.svg)
+
 Full-stack, multi-tenant project management app (Jira/Trello-lite) with real-time Kanban boards.
+
 
 ## Features
 - JWT authentication with PBKDF2 password hashing (stdlib implementation)
